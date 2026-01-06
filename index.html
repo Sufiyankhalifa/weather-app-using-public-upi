@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atmosphere | Premium Weather</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="glass-card">
+        <!-- Search Section -->
+        <div class="search-box">
+          <i class="fa-solid fa-location-dot"></i>
+          <input type="text" id="city-input" placeholder="Search your city...">
+          <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <!-- Weather Main Info -->
+        <div class="weather-main">
+          <div class="weather-icon-container">
+            <img id="weather-icon" src="" alt="Weather Icon" class="hidden">
+          </div>
+          <h1 id="temperature">--°</h1>
+          <h2 id="city-name">--</h2>
+          <p id="condition">--</p>
+        </div>
+
+        <!-- Weather Details -->
+        <div class="weather-details">
+          <div class="detail-item">
+            <i class="fa-solid fa-wind"></i>
+            <div>
+              <span id="wind-speed">-- km/h</span>
+              <p>Wind</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="fa-solid fa-droplet"></i>
+            <div>
+              <span id="humidity">--%</span>
+              <p>Humidity</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="fa-solid fa-eye"></i>
+            <div>
+              <span id="visibility">-- km</span>
+              <p>Visibility</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
